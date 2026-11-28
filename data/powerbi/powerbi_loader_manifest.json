@@ -1,15 +1,15 @@
 {
-  "started_at": "2026-11-27T14:52:46Z",
-  "finished_at": "2026-11-27T15:20:07Z",
+  "started_at": "2026-11-28T14:01:46Z",
+  "finished_at": "2026-11-28T14:24:48Z",
   "event_pages_fetched": 149,
-  "events_processed": 5123,
+  "events_processed": 5124,
   "existing_events_loaded": 5123,
-  "events_added": 0,
+  "events_added": 1,
   "events_replaced": 2151,
-  "events_skipped_existing": 84,
+  "events_skipped_existing": 83,
   "incremental": true,
   "stopped_after_existing_page": true,
-  "participant_links_written_inside_events": 209474,
+  "participant_links_written_inside_events": 209475,
   "unique_person_ids_enriched": 3173,
   "organizations_loaded": 204,
   "personal_fields_saved": false,
@@ -19,30 +19,30 @@
   "duplicate_events_removed": 0,
   "duplicate_event_ids_removed": [],
   "participant_role_counts": {
-    "participant": 209473,
+    "participant": 209474,
     "trainer": 1
   },
   "non_participant_role_links": 1,
   "dashboard_summary": {
     "schema_version": 1,
     "cards": {
-      "trainings": 5123,
+      "trainings": 5124,
       "people_trained": 6880,
-      "participant_links": 209474,
-      "avg_participant_links_per_training": 40.89,
-      "avg_unique_people_per_training": 40.89
+      "participant_links": 209475,
+      "avg_participant_links_per_training": 40.88,
+      "avg_unique_people_per_training": 40.88
     },
     "visuals": {
       "participants_by_gender": [
         {
           "gender": "male",
-          "participant_links": 74704,
+          "participant_links": 74705,
           "unique_people": 2207
         },
         {
           "gender": "female",
-          "participant_links": 59911,
-          "unique_people": 1645
+          "participant_links": 59919,
+          "unique_people": 1646
         },
         {
           "gender": "other",
@@ -58,8 +58,8 @@
       "participants_by_region": [
         {
           "region": "Europe Region",
-          "participant_links": 52753,
-          "unique_people": 1467
+          "participant_links": 52761,
+          "unique_people": 1468
         },
         {
           "region": "Asia Pacific Region",
@@ -73,7 +73,7 @@
         },
         {
           "region": "Africa Region",
-          "participant_links": 29550,
+          "participant_links": 29551,
           "unique_people": 1132
         },
         {
@@ -1054,7 +1054,7 @@
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72358,
+          "participant_links": 72359,
           "unique_people": 2665
         }
       ],
@@ -2557,7 +2557,7 @@
       "participants_by_role": [
         {
           "role": "participant",
-          "participant_links": 209473,
+          "participant_links": 209474,
           "unique_people": 6880
         },
         {
@@ -2569,8 +2569,8 @@
       "trainings_by_event_type": [
         {
           "event_type": "ondemand",
-          "event_count": 5066,
-          "unique_events": 5066
+          "event_count": 5067,
+          "unique_events": 5067
         },
         {
           "event_type": "scheduled",
@@ -3314,8 +3314,8 @@
   "model_file": "data/powerbi/trainings_facilitator_model.json",
   "model_schema_version": 1,
   "model_counts": {
-    "events": 5123,
-    "participants": 209474,
+    "events": 5124,
+    "participants": 209475,
     "participant_languages": 314779,
     "participant_training_tags": 32000,
     "training_tag_categories": 5,
