@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-11-28T14:01:46Z",
-  "finished_at": "2026-11-28T14:24:48Z",
+  "started_at": "2026-11-29T14:04:32Z",
+  "finished_at": "2026-11-29T14:21:00Z",
   "event_pages_fetched": 149,
   "events_processed": 5124,
-  "existing_events_loaded": 5123,
-  "events_added": 1,
-  "events_replaced": 2151,
+  "existing_events_loaded": 5124,
+  "events_added": 0,
+  "events_replaced": 2152,
   "events_skipped_existing": 83,
   "incremental": true,
   "stopped_after_existing_page": true,
@@ -58,27 +58,27 @@
       "participants_by_region": [
         {
           "region": "Europe Region",
-          "participant_links": 52761,
+          "participant_links": 52727,
           "unique_people": 1468
         },
         {
           "region": "Asia Pacific Region",
-          "participant_links": 35877,
-          "unique_people": 1146
+          "participant_links": 35923,
+          "unique_people": 1150
         },
         {
           "region": "Americas Region",
-          "participant_links": 32691,
+          "participant_links": 32684,
           "unique_people": 963
         },
         {
           "region": "Africa Region",
-          "participant_links": 29551,
-          "unique_people": 1132
+          "participant_links": 29554,
+          "unique_people": 1135
         },
         {
           "region": "Middle East and North Africa Region",
-          "participant_links": 10618,
+          "participant_links": 10610,
           "unique_people": 338
         }
       ],
