@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-29T14:04:32Z",
-  "finished_at": "2026-11-29T14:21:00Z",
+  "started_at": "2026-11-30T16:45:07Z",
+  "finished_at": "2026-11-30T17:07:22Z",
   "event_pages_fetched": 149,
   "events_processed": 5124,
   "existing_events_loaded": 5124,
@@ -177,8 +177,8 @@
         },
         {
           "sending_organisation": "British Red Cross",
-          "participant_links": 4673,
-          "unique_people": 118
+          "participant_links": 4681,
+          "unique_people": 119
         },
         {
           "sending_organisation": "Finnish Red Cross",
@@ -1044,8 +1044,8 @@
       "participants_by_organisation_type": [
         {
           "organisation_type": "National Society",
-          "participant_links": 107616,
-          "unique_people": 3520
+          "participant_links": 107624,
+          "unique_people": 3521
         },
         {
           "organisation_type": "IFRC",
@@ -1054,7 +1054,7 @@
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72359,
+          "participant_links": 72351,
           "unique_people": 2665
         }
       ],
