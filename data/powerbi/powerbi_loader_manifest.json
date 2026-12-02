@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-30T16:45:07Z",
-  "finished_at": "2026-11-30T17:07:22Z",
+  "started_at": "2026-12-01T23:41:18Z",
+  "finished_at": "2026-12-02T00:06:17Z",
   "event_pages_fetched": 149,
   "events_processed": 5124,
   "existing_events_loaded": 5124,
@@ -9,8 +9,8 @@
   "events_skipped_existing": 83,
   "incremental": true,
   "stopped_after_existing_page": true,
-  "participant_links_written_inside_events": 209475,
-  "unique_person_ids_enriched": 3173,
+  "participant_links_written_inside_events": 209483,
+  "unique_person_ids_enriched": 3174,
   "organizations_loaded": 204,
   "personal_fields_saved": false,
   "output_schema_version": 2,
@@ -19,7 +19,7 @@
   "duplicate_events_removed": 0,
   "duplicate_event_ids_removed": [],
   "participant_role_counts": {
-    "participant": 209474,
+    "participant": 209482,
     "trainer": 1
   },
   "non_participant_role_links": 1,
@@ -27,8 +27,8 @@
     "schema_version": 1,
     "cards": {
       "trainings": 5124,
-      "people_trained": 6880,
-      "participant_links": 209475,
+      "people_trained": 6881,
+      "participant_links": 209483,
       "avg_participant_links_per_training": 40.88,
       "avg_unique_people_per_training": 40.88
     },
@@ -41,8 +41,8 @@
         },
         {
           "gender": "female",
-          "participant_links": 59919,
-          "unique_people": 1646
+          "participant_links": 59932,
+          "unique_people": 1648
         },
         {
           "gender": "other",
@@ -73,8 +73,8 @@
         },
         {
           "region": "Africa Region",
-          "participant_links": 29554,
-          "unique_people": 1135
+          "participant_links": 29567,
+          "unique_people": 1137
         },
         {
           "region": "Middle East and North Africa Region",
@@ -297,8 +297,8 @@
         },
         {
           "sending_organisation": "Nigerian Red Cross Society",
-          "participant_links": 1325,
-          "unique_people": 42
+          "participant_links": 1330,
+          "unique_people": 43
         },
         {
           "sending_organisation": "Indonesian Red Cross Society",
@@ -362,8 +362,8 @@
         },
         {
           "sending_organisation": "The Uganda Red Cross Society",
-          "participant_links": 795,
-          "unique_people": 43
+          "participant_links": 803,
+          "unique_people": 44
         },
         {
           "sending_organisation": "Belgian Red Cross (RKV)",
@@ -1044,8 +1044,8 @@
       "participants_by_organisation_type": [
         {
           "organisation_type": "National Society",
-          "participant_links": 107624,
-          "unique_people": 3521
+          "participant_links": 107637,
+          "unique_people": 3523
         },
         {
           "organisation_type": "IFRC",
@@ -1054,7 +1054,7 @@
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72351,
+          "participant_links": 72346,
           "unique_people": 2665
         }
       ],
@@ -1943,8 +1943,8 @@
         },
         {
           "training_type": "WORC",
-          "participant_links": 4841,
-          "unique_people": 2806
+          "participant_links": 4842,
+          "unique_people": 2807
         },
         {
           "training_type": "PSEA",
@@ -2557,8 +2557,8 @@
       "participants_by_role": [
         {
           "role": "participant",
-          "participant_links": 209474,
-          "unique_people": 6880
+          "participant_links": 209482,
+          "unique_people": 6881
         },
         {
           "role": "trainer",
@@ -3315,7 +3315,7 @@
   "model_schema_version": 1,
   "model_counts": {
     "events": 5124,
-    "participants": 209475,
+    "participants": 209483,
     "participant_languages": 314779,
     "participant_training_tags": 32000,
     "training_tag_categories": 5,
