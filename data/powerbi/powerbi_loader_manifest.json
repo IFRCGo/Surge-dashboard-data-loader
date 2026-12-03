@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-01T23:41:18Z",
-  "finished_at": "2026-12-02T00:06:17Z",
+  "started_at": "2026-12-03T04:48:52Z",
+  "finished_at": "2026-12-03T05:08:05Z",
   "event_pages_fetched": 149,
   "events_processed": 5124,
   "existing_events_loaded": 5124,
@@ -9,8 +9,8 @@
   "events_skipped_existing": 83,
   "incremental": true,
   "stopped_after_existing_page": true,
-  "participant_links_written_inside_events": 209483,
-  "unique_person_ids_enriched": 3174,
+  "participant_links_written_inside_events": 209492,
+  "unique_person_ids_enriched": 3175,
   "organizations_loaded": 204,
   "personal_fields_saved": false,
   "output_schema_version": 2,
@@ -19,7 +19,7 @@
   "duplicate_events_removed": 0,
   "duplicate_event_ids_removed": [],
   "participant_role_counts": {
-    "participant": 209482,
+    "participant": 209491,
     "trainer": 1
   },
   "non_participant_role_links": 1,
@@ -27,8 +27,8 @@
     "schema_version": 1,
     "cards": {
       "trainings": 5124,
-      "people_trained": 6881,
-      "participant_links": 209483,
+      "people_trained": 6882,
+      "participant_links": 209492,
       "avg_participant_links_per_training": 40.88,
       "avg_unique_people_per_training": 40.88
     },
@@ -36,8 +36,8 @@
       "participants_by_gender": [
         {
           "gender": "male",
-          "participant_links": 74705,
-          "unique_people": 2207
+          "participant_links": 74710,
+          "unique_people": 2208
         },
         {
           "gender": "female",
@@ -1054,8 +1054,8 @@
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72346,
-          "unique_people": 2665
+          "participant_links": 72355,
+          "unique_people": 2666
         }
       ],
       "participants_by_language": [
@@ -2557,8 +2557,8 @@
       "participants_by_role": [
         {
           "role": "participant",
-          "participant_links": 209482,
-          "unique_people": 6881
+          "participant_links": 209491,
+          "unique_people": 6882
         },
         {
           "role": "trainer",
@@ -3315,7 +3315,7 @@
   "model_schema_version": 1,
   "model_counts": {
     "events": 5124,
-    "participants": 209483,
+    "participants": 209492,
     "participant_languages": 314779,
     "participant_training_tags": 32000,
     "training_tag_categories": 5,
