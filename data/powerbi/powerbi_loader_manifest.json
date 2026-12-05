@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-04T05:50:38Z",
-  "finished_at": "2026-12-04T06:08:53Z",
+  "started_at": "2026-12-05T14:10:17Z",
+  "finished_at": "2026-12-05T14:37:07Z",
   "event_pages_fetched": 149,
   "events_processed": 5124,
   "existing_events_loaded": 5124,
@@ -58,8 +58,8 @@
       "participants_by_region": [
         {
           "region": "Europe Region",
-          "participant_links": 52727,
-          "unique_people": 1468
+          "participant_links": 52741,
+          "unique_people": 1469
         },
         {
           "region": "Asia Pacific Region",
