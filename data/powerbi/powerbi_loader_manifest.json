@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-05T14:10:17Z",
-  "finished_at": "2026-12-05T14:37:07Z",
+  "started_at": "2026-12-06T14:17:39Z",
+  "finished_at": "2026-12-06T14:35:52Z",
   "event_pages_fetched": 149,
   "events_processed": 5124,
   "existing_events_loaded": 5124,
@@ -9,7 +9,7 @@
   "events_skipped_existing": 83,
   "incremental": true,
   "stopped_after_existing_page": true,
-  "participant_links_written_inside_events": 209492,
+  "participant_links_written_inside_events": 209493,
   "unique_person_ids_enriched": 3175,
   "organizations_loaded": 204,
   "personal_fields_saved": false,
@@ -19,7 +19,7 @@
   "duplicate_events_removed": 0,
   "duplicate_event_ids_removed": [],
   "participant_role_counts": {
-    "participant": 209491,
+    "participant": 209492,
     "trainer": 1
   },
   "non_participant_role_links": 1,
@@ -28,7 +28,7 @@
     "cards": {
       "trainings": 5124,
       "people_trained": 6882,
-      "participant_links": 209492,
+      "participant_links": 209493,
       "avg_participant_links_per_training": 40.88,
       "avg_unique_people_per_training": 40.88
     },
@@ -41,7 +41,7 @@
         },
         {
           "gender": "female",
-          "participant_links": 59932,
+          "participant_links": 59933,
           "unique_people": 1648
         },
         {
@@ -58,27 +58,27 @@
       "participants_by_region": [
         {
           "region": "Europe Region",
-          "participant_links": 52741,
+          "participant_links": 52775,
           "unique_people": 1469
         },
         {
           "region": "Asia Pacific Region",
-          "participant_links": 35923,
-          "unique_people": 1150
+          "participant_links": 35877,
+          "unique_people": 1146
         },
         {
           "region": "Americas Region",
-          "participant_links": 32688,
-          "unique_people": 964
+          "participant_links": 32687,
+          "unique_people": 962
         },
         {
           "region": "Africa Region",
-          "participant_links": 29571,
-          "unique_people": 1137
+          "participant_links": 29577,
+          "unique_people": 1136
         },
         {
           "region": "Middle East and North Africa Region",
-          "participant_links": 10610,
+          "participant_links": 10618,
           "unique_people": 338
         }
       ],
@@ -1054,14 +1054,14 @@
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72347,
+          "participant_links": 72348,
           "unique_people": 2665
         }
       ],
       "participants_by_language": [
         {
           "language": "English",
-          "participant_links": 101127,
+          "participant_links": 101128,
           "unique_people": 2707
         },
         {
@@ -1585,18 +1585,18 @@
           "unique_people": 6
         },
         {
+          "language": "Zulu",
+          "participant_links": 99,
+          "unique_people": 6
+        },
+        {
           "language": "Basque",
           "participant_links": 98,
           "unique_people": 2
         },
         {
-          "language": "Zulu",
-          "participant_links": 98,
-          "unique_people": 6
-        },
-        {
           "language": "Southern Sotho",
-          "participant_links": 96,
+          "participant_links": 97,
           "unique_people": 6
         },
         {
@@ -1671,7 +1671,7 @@
         },
         {
           "language": "Xhosa",
-          "participant_links": 63,
+          "participant_links": 64,
           "unique_people": 3
         },
         {
@@ -1786,7 +1786,7 @@
         },
         {
           "language": "Pedi",
-          "participant_links": 28,
+          "participant_links": 29,
           "unique_people": 2
         },
         {
@@ -1943,8 +1943,8 @@
         },
         {
           "training_type": "WORC",
-          "participant_links": 4842,
-          "unique_people": 2807
+          "participant_links": 4843,
+          "unique_people": 2808
         },
         {
           "training_type": "PSEA",
@@ -2557,7 +2557,7 @@
       "participants_by_role": [
         {
           "role": "participant",
-          "participant_links": 209491,
+          "participant_links": 209492,
           "unique_people": 6882
         },
         {
@@ -3315,8 +3315,8 @@
   "model_schema_version": 1,
   "model_counts": {
     "events": 5124,
-    "participants": 209492,
-    "participant_languages": 314803,
+    "participants": 209493,
+    "participant_languages": 314808,
     "participant_training_tags": 32000,
     "training_tag_categories": 5,
     "organisation_type_categories": 3
