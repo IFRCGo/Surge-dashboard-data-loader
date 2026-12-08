@@ -1,16 +1,16 @@
 {
-  "started_at": "2026-12-07T16:50:32Z",
-  "finished_at": "2026-12-07T17:16:03Z",
-  "event_pages_fetched": 149,
-  "events_processed": 5124,
+  "started_at": "2026-12-08T16:30:33Z",
+  "finished_at": "2026-12-08T16:45:56Z",
+  "event_pages_fetched": 150,
+  "events_processed": 5135,
   "existing_events_loaded": 5124,
-  "events_added": 0,
+  "events_added": 11,
   "events_replaced": 2152,
-  "events_skipped_existing": 83,
+  "events_skipped_existing": 87,
   "incremental": true,
   "stopped_after_existing_page": true,
-  "participant_links_written_inside_events": 209493,
-  "unique_person_ids_enriched": 3175,
+  "participant_links_written_inside_events": 209523,
+  "unique_person_ids_enriched": 3177,
   "organizations_loaded": 204,
   "personal_fields_saved": false,
   "output_schema_version": 2,
@@ -19,18 +19,18 @@
   "duplicate_events_removed": 0,
   "duplicate_event_ids_removed": [],
   "participant_role_counts": {
-    "participant": 209492,
+    "participant": 209522,
     "trainer": 1
   },
   "non_participant_role_links": 1,
   "dashboard_summary": {
     "schema_version": 1,
     "cards": {
-      "trainings": 5124,
-      "people_trained": 6882,
-      "participant_links": 209493,
-      "avg_participant_links_per_training": 40.88,
-      "avg_unique_people_per_training": 40.88
+      "trainings": 5135,
+      "people_trained": 6883,
+      "participant_links": 209523,
+      "avg_participant_links_per_training": 40.8,
+      "avg_unique_people_per_training": 40.8
     },
     "visuals": {
       "participants_by_gender": [
@@ -41,8 +41,8 @@
         },
         {
           "gender": "female",
-          "participant_links": 59933,
-          "unique_people": 1648
+          "participant_links": 59963,
+          "unique_people": 1649
         },
         {
           "gender": "other",
@@ -58,8 +58,8 @@
       "participants_by_region": [
         {
           "region": "Europe Region",
-          "participant_links": 52775,
-          "unique_people": 1469
+          "participant_links": 52779,
+          "unique_people": 1470
         },
         {
           "region": "Asia Pacific Region",
@@ -187,7 +187,7 @@
         },
         {
           "sending_organisation": "IFRC MENA",
-          "participant_links": 3825,
+          "participant_links": 3824,
           "unique_people": 101
         },
         {
@@ -227,7 +227,7 @@
         },
         {
           "sending_organisation": "Swedish Red Cross",
-          "participant_links": 2329,
+          "participant_links": 2330,
           "unique_people": 76
         },
         {
@@ -342,8 +342,8 @@
         },
         {
           "sending_organisation": "Lebanese Red Cross",
-          "participant_links": 1035,
-          "unique_people": 40
+          "participant_links": 1036,
+          "unique_people": 41
         },
         {
           "sending_organisation": "Icelandic Red Cross",
@@ -1044,34 +1044,34 @@
       "participants_by_organisation_type": [
         {
           "organisation_type": "National Society",
-          "participant_links": 107646,
-          "unique_people": 3525
+          "participant_links": 107648,
+          "unique_people": 3526
         },
         {
           "organisation_type": "IFRC",
-          "participant_links": 29500,
+          "participant_links": 29499,
           "unique_people": 724
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72347,
-          "unique_people": 2665
+          "participant_links": 72376,
+          "unique_people": 2666
         }
       ],
       "participants_by_language": [
         {
           "language": "English",
-          "participant_links": 101142,
+          "participant_links": 101143,
           "unique_people": 2708
         },
         {
           "language": "French",
-          "participant_links": 49657,
+          "participant_links": 49658,
           "unique_people": 1265
         },
         {
           "language": "Spanish",
-          "participant_links": 38389,
+          "participant_links": 38390,
           "unique_people": 889
         },
         {
@@ -1111,7 +1111,7 @@
         },
         {
           "language": "Swedish",
-          "participant_links": 4119,
+          "participant_links": 4120,
           "unique_people": 115
         },
         {
@@ -1211,7 +1211,7 @@
         },
         {
           "language": "Norwegian",
-          "participant_links": 792,
+          "participant_links": 793,
           "unique_people": 23
         },
         {
@@ -1943,8 +1943,8 @@
         },
         {
           "training_type": "WORC",
-          "participant_links": 4843,
-          "unique_people": 2808
+          "participant_links": 4844,
+          "unique_people": 2809
         },
         {
           "training_type": "PSEA",
@@ -2113,8 +2113,8 @@
         },
         {
           "training_type": "RCRC",
-          "participant_links": 62,
-          "unique_people": 59
+          "participant_links": 63,
+          "unique_people": 60
         },
         {
           "training_type": "SEC",
@@ -2557,8 +2557,8 @@
       "participants_by_role": [
         {
           "role": "participant",
-          "participant_links": 209492,
-          "unique_people": 6882
+          "participant_links": 209522,
+          "unique_people": 6883
         },
         {
           "role": "trainer",
@@ -2569,8 +2569,8 @@
       "trainings_by_event_type": [
         {
           "event_type": "ondemand",
-          "event_count": 5067,
-          "unique_events": 5067
+          "event_count": 5078,
+          "unique_events": 5078
         },
         {
           "event_type": "scheduled",
@@ -3314,9 +3314,9 @@
   "model_file": "data/powerbi/trainings_facilitator_model.json",
   "model_schema_version": 1,
   "model_counts": {
-    "events": 5124,
-    "participants": 209493,
-    "participant_languages": 314878,
+    "events": 5135,
+    "participants": 209523,
+    "participant_languages": 314883,
     "participant_training_tags": 32000,
     "training_tag_categories": 5,
     "organisation_type_categories": 3
