@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-12-08T16:30:33Z",
-  "finished_at": "2026-12-08T16:45:56Z",
+  "started_at": "2026-12-09T18:47:47Z",
+  "finished_at": "2026-12-09T19:07:45Z",
   "event_pages_fetched": 150,
   "events_processed": 5135,
-  "existing_events_loaded": 5124,
-  "events_added": 11,
-  "events_replaced": 2152,
+  "existing_events_loaded": 5135,
+  "events_added": 0,
+  "events_replaced": 2163,
   "events_skipped_existing": 87,
   "incremental": true,
   "stopped_after_existing_page": true,
@@ -41,8 +41,8 @@
         },
         {
           "gender": "female",
-          "participant_links": 59963,
-          "unique_people": 1649
+          "participant_links": 59967,
+          "unique_people": 1650
         },
         {
           "gender": "other",
