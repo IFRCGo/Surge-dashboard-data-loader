@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-09T18:47:47Z",
-  "finished_at": "2026-12-09T19:07:45Z",
+  "started_at": "2026-12-10T20:44:10Z",
+  "finished_at": "2026-12-10T21:06:08Z",
   "event_pages_fetched": 150,
   "events_processed": 5135,
   "existing_events_loaded": 5135,
@@ -9,7 +9,7 @@
   "events_skipped_existing": 87,
   "incremental": true,
   "stopped_after_existing_page": true,
-  "participant_links_written_inside_events": 209523,
+  "participant_links_written_inside_events": 209524,
   "unique_person_ids_enriched": 3177,
   "organizations_loaded": 204,
   "personal_fields_saved": false,
@@ -19,7 +19,7 @@
   "duplicate_events_removed": 0,
   "duplicate_event_ids_removed": [],
   "participant_role_counts": {
-    "participant": 209522,
+    "participant": 209523,
     "trainer": 1
   },
   "non_participant_role_links": 1,
@@ -28,7 +28,7 @@
     "cards": {
       "trainings": 5135,
       "people_trained": 6883,
-      "participant_links": 209523,
+      "participant_links": 209524,
       "avg_participant_links_per_training": 40.8,
       "avg_unique_people_per_training": 40.8
     },
@@ -36,8 +36,8 @@
       "participants_by_gender": [
         {
           "gender": "male",
-          "participant_links": 74718,
-          "unique_people": 2209
+          "participant_links": 74738,
+          "unique_people": 2210
         },
         {
           "gender": "female",
@@ -68,8 +68,8 @@
         },
         {
           "region": "Americas Region",
-          "participant_links": 32703,
-          "unique_people": 963
+          "participant_links": 32713,
+          "unique_people": 964
         },
         {
           "region": "Africa Region",
@@ -416,6 +416,11 @@
           "unique_people": 23
         },
         {
+          "sending_organisation": "Honduran Red Cross",
+          "participant_links": 587,
+          "unique_people": 19
+        },
+        {
           "sending_organisation": "The Gambia Red Cross Society",
           "participant_links": 580,
           "unique_people": 15
@@ -424,11 +429,6 @@
           "sending_organisation": "Zimbabwe Red Cross Society",
           "participant_links": 580,
           "unique_people": 24
-        },
-        {
-          "sending_organisation": "Honduran Red Cross",
-          "participant_links": 568,
-          "unique_people": 18
         },
         {
           "sending_organisation": "Syrian Arab Red Crescent",
@@ -501,6 +501,11 @@
           "unique_people": 10
         },
         {
+          "sending_organisation": "Salvadorean Red Cross Society",
+          "participant_links": 340,
+          "unique_people": 19
+        },
+        {
           "sending_organisation": "The Sudanese Red Crescent",
           "participant_links": 337,
           "unique_people": 10
@@ -514,11 +519,6 @@
           "sending_organisation": "Singapore Red Cross Society",
           "participant_links": 331,
           "unique_people": 15
-        },
-        {
-          "sending_organisation": "Salvadorean Red Cross Society",
-          "participant_links": 330,
-          "unique_people": 18
         },
         {
           "sending_organisation": "Luxembourg Red Cross",
@@ -982,8 +982,8 @@
         },
         {
           "sending_organisation": "Baphalali Eswatini Red Cross Society",
-          "participant_links": 9,
-          "unique_people": 3
+          "participant_links": 10,
+          "unique_people": 4
         },
         {
           "sending_organisation": "Kiribati Red Cross Society",
@@ -1044,8 +1044,8 @@
       "participants_by_organisation_type": [
         {
           "organisation_type": "National Society",
-          "participant_links": 107648,
-          "unique_people": 3526
+          "participant_links": 107678,
+          "unique_people": 3529
         },
         {
           "organisation_type": "IFRC",
@@ -1054,8 +1054,8 @@
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72376,
-          "unique_people": 2666
+          "participant_links": 72347,
+          "unique_people": 2663
         }
       ],
       "participants_by_language": [
@@ -2557,7 +2557,7 @@
       "participants_by_role": [
         {
           "role": "participant",
-          "participant_links": 209522,
+          "participant_links": 209523,
           "unique_people": 6883
         },
         {
@@ -3315,7 +3315,7 @@
   "model_schema_version": 1,
   "model_counts": {
     "events": 5135,
-    "participants": 209523,
+    "participants": 209524,
     "participant_languages": 314883,
     "participant_training_tags": 32000,
     "training_tag_categories": 5,
