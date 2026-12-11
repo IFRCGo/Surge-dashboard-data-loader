@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-10T20:44:10Z",
-  "finished_at": "2026-12-10T21:06:08Z",
+  "started_at": "2026-12-11T21:51:51Z",
+  "finished_at": "2026-12-11T22:16:52Z",
   "event_pages_fetched": 150,
   "events_processed": 5135,
   "existing_events_loaded": 5135,
@@ -9,8 +9,8 @@
   "events_skipped_existing": 87,
   "incremental": true,
   "stopped_after_existing_page": true,
-  "participant_links_written_inside_events": 209524,
-  "unique_person_ids_enriched": 3177,
+  "participant_links_written_inside_events": 209526,
+  "unique_person_ids_enriched": 3178,
   "organizations_loaded": 204,
   "personal_fields_saved": false,
   "output_schema_version": 2,
@@ -19,7 +19,7 @@
   "duplicate_events_removed": 0,
   "duplicate_event_ids_removed": [],
   "participant_role_counts": {
-    "participant": 209523,
+    "participant": 209525,
     "trainer": 1
   },
   "non_participant_role_links": 1,
@@ -27,8 +27,8 @@
     "schema_version": 1,
     "cards": {
       "trainings": 5135,
-      "people_trained": 6883,
-      "participant_links": 209524,
+      "people_trained": 6884,
+      "participant_links": 209526,
       "avg_participant_links_per_training": 40.8,
       "avg_unique_people_per_training": 40.8
     },
@@ -36,8 +36,8 @@
       "participants_by_gender": [
         {
           "gender": "male",
-          "participant_links": 74738,
-          "unique_people": 2210
+          "participant_links": 74740,
+          "unique_people": 2211
         },
         {
           "gender": "female",
@@ -63,8 +63,8 @@
         },
         {
           "region": "Asia Pacific Region",
-          "participant_links": 35877,
-          "unique_people": 1146
+          "participant_links": 35879,
+          "unique_people": 1147
         },
         {
           "region": "Americas Region",
@@ -1054,15 +1054,15 @@
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72347,
-          "unique_people": 2663
+          "participant_links": 72349,
+          "unique_people": 2664
         }
       ],
       "participants_by_language": [
         {
           "language": "English",
-          "participant_links": 101143,
-          "unique_people": 2708
+          "participant_links": 101145,
+          "unique_people": 2709
         },
         {
           "language": "French",
@@ -2557,8 +2557,8 @@
       "participants_by_role": [
         {
           "role": "participant",
-          "participant_links": 209523,
-          "unique_people": 6883
+          "participant_links": 209525,
+          "unique_people": 6884
         },
         {
           "role": "trainer",
@@ -3287,7 +3287,7 @@
       ],
       "time": {
         "min": "2009-09-04T09:29:51.000000Z",
-        "max": "2026-11-09T17:43:12.000000Z",
+        "max": "2026-12-02T18:37:15.000000Z",
         "years": [
           "2009",
           "2010",
@@ -3315,8 +3315,8 @@
   "model_schema_version": 1,
   "model_counts": {
     "events": 5135,
-    "participants": 209524,
-    "participant_languages": 314883,
+    "participants": 209526,
+    "participant_languages": 314885,
     "participant_training_tags": 32000,
     "training_tag_categories": 5,
     "organisation_type_categories": 3
