@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-11T21:51:51Z",
-  "finished_at": "2026-12-11T22:16:52Z",
+  "started_at": "2026-12-12T20:34:56Z",
+  "finished_at": "2026-12-12T21:00:33Z",
   "event_pages_fetched": 150,
   "events_processed": 5135,
   "existing_events_loaded": 5135,
@@ -192,8 +192,8 @@
         },
         {
           "sending_organisation": "IFRC Europe",
-          "participant_links": 3717,
-          "unique_people": 83
+          "participant_links": 3719,
+          "unique_people": 84
         },
         {
           "sending_organisation": "American Red Cross",
@@ -1049,12 +1049,12 @@
         },
         {
           "organisation_type": "IFRC",
-          "participant_links": 29499,
-          "unique_people": 724
+          "participant_links": 29501,
+          "unique_people": 725
         },
         {
           "organisation_type": "Other",
-          "participant_links": 72349,
+          "participant_links": 72347,
           "unique_people": 2664
         }
       ],
